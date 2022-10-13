@@ -2,7 +2,7 @@
 
 
 ## 13-10-22
-###Agenda
+### Agenda
 * outcomes of polls (top three topics to discuss)
     * is everyone okay with this? do we need to discuss?
         * Multi-scale gas flow
@@ -12,7 +12,7 @@
     * who wants to lead which one? (or do we work on them together?)
     * start with observations required (area, cadence, sensitivity, spectral/spatial resolution)
 
-###Discussion:
+### Discussion:
 
 AH: start with these three and work on 'the rest' once we've got a framework together.
 MB: need to be sure that when we dive into these cases, we need to make sure we're taking as many telescope properties/requirements as possible. struggled with telescope requirements for the use cases as submitted.
@@ -75,7 +75,7 @@ MB: need to narrow down our comparison so that they're realistic.
 
 
 
-Actions:
+### Actions
 PK: ask Jo for some representative sensitivity calculations so that we can start playing with numbers
 
 PK: put three selected use cases in this workspace
