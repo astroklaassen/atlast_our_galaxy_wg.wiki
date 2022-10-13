@@ -12,7 +12,7 @@
     * who wants to lead which one? (or do we work on them together?)
     * start with observations required (area, cadence, sensitivity, spectral/spatial resolution)
 
-### Discussion:
+### Discussion
 
 AH: start with these three and work on 'the rest' once we've got a framework together.
 MB: need to be sure that when we dive into these cases, we need to make sure we're taking as many telescope properties/requirements as possible. struggled with telescope requirements for the use cases as submitted.
